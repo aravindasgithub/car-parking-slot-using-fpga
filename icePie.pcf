@@ -1,0 +1,26 @@
+#parking.pcf
+
+#Pin constraints for the parking counter project on the icePie board.
+
+set_io -nowarn clk      35  # 12MHz Clock
+
+#--- UART ---
+
+set_io -nowarn tx        9  # UART Transmit Output
+
+#--- Inputs ---
+
+set_io -nowarn btn1_n    10 # Input: Decrement slots (Built-in Button)
+set_io -nowarn enc_sw     43 # Input: Print slots to UART
+
+#--- Outputs (LEDs are Active Low) ---
+
+set_io -nowarn led_blue_n 11  # Output: Decrement confirmation flash
+set_io -nowarn led_amber_n 37 # Output: Print confirmation flash
+set_io -nowarn led_rgb_red_n 40 # Output: UART TX Busy indicator
+
+#Unused pins from original file (commented out)
+
+set_io -nowarn rx        6
+
+set_io -nowarn btn2_n     34
